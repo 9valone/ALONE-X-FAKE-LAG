@@ -1,4 +1,4 @@
-# ALONE-X-FAKE-LAG// language: C++, file: alone_x.cpp, target: Windows 11, MSVC
+// ALONE-X-FAKE-LAG// language: C++, file: alone_x.cpp, target: Windows 11, MSVC
 // *user-mode queue delay simulation; network timing shifts per game build and anticheat rules*
 #include <chrono>
 #include <cstdint>
